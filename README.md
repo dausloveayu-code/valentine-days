@@ -1,6 +1,6 @@
-# ❤️ Happy Valentine L
+# buat cewe aku 
 
-A beautiful, interactive, and romantic web experience designed as a special Valentine's Day gift. This project features a multi-step interactive flow that leads to a stunning 3D Dome Gallery of memories.
+sayang aku gabisa buat kaya gini,gabisa buat kata kata yang maniss,tapi aku sayang sekali sama kamu sayangg,sama samaa terus yaa. jadii pacar aku yaa?? ini seriusan gaa becanda kaya tadii,tadi masih grogi ngajaknya
 
 ## ✨ Features
 
